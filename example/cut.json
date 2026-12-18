@@ -1,0 +1,17 @@
+{
+  "name": "Example",
+  "fps": 25, "width": 1080, "height": 1920,
+  "video": [
+    [
+      {"file": "camera.mp4", "from": 0, "length": 2, "zoom": [1, 1.1], "note": "slow push in"},
+      {"file": "camera.mp4", "from": 3, "length": 2, "dissolve": 0.4, "speed": 1.2}
+    ],
+    [
+      {"file": "title.mov", "at": 1, "length": 2}
+    ]
+  ],
+  "audio": [
+    [{"file": "music.wav", "from": 1.5, "length": 4}]
+  ],
+  "markers": [{"at": 2, "name": "beat", "comment": "cut on the beat"}]
+}

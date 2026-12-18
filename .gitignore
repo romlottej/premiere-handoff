@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+example/*.mp4
+example/*.mov
+example/*.wav
+example/*.xml
+example/package/
