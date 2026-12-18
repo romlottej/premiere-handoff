@@ -78,7 +78,7 @@ Still images, speed ramps, effects, color grades, and more than one sound channe
 
 ## Tested
 
-The project format has been used for real hand-offs to Premiere Pro on Windows. This version was rewritten from that tool for publishing: its files pass all checks here, but **this version has not been opened in Premiere yet**. The Mac script ran on Linux only. If something does not import, please open an issue.
+The example project was packed, copied to an editing computer and opened in Premiere Pro: zoom, dissolve, speed change, transparent graphic, sound and marker all arrived. The Mac script ran on Linux only. If something does not import, please open an issue.
 
 Tests: `pip install pytest`, then `pytest`.
 
